@@ -18,7 +18,8 @@ ApkStudio runs Android Studio on your Android phone or tablet, so you can make A
 without a computer. Write the code, build it, and run it on the same phone, then debug it right
 there.
 
-ApkStudio is coming soon to Google Play. This repository is where to
+Get ApkStudio on [Google Play](https://play.google.com/store/apps/details?id=tech.ula.apkstudio).
+This repository is where to
 [report issues and ask questions](https://github.com/CypherpunkArmory/ApkStudio/issues).
 
 ## What you can do
